@@ -154,3 +154,5 @@ impl Component {
         self.name
     }
 }
+
+pub mod appimage;
