@@ -1,50 +1,32 @@
-# SigmaOS-SigmaOS-appimaged Component Wiki
+# SigmaOS-appimaged Component Wiki
 
-## Overview
-SigmaOS-SigmaOS-appimaged provides No GitHub description is set; component scope remains unclassified. for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+No GitHub description is set; component scope remains unclassified
 
-## Principles
-- Single Responsibility
-- SigmaOS-appimaged Abstraction
-- Fail-Fast on SigmaOS-appimaged Initialization Errors
-- Deterministic SigmaOS-appimaged Setup
-- Clear Abstraction Over SigmaOS-appimaged APIs
-- Composition over Inheritance for SigmaOS-appimaged extensions
+## Component contract
 
-## Architecture
-SigmaOS-SigmaOS-appimaged follows a SigmaOS-appimaged pattern:
-- **SigmaOS-appimaged Core**: Provides SigmaOS-appimaged support, SigmaOS-appimaged management, and SigmaOS-appimaged tracking
-- **Management**: Supports SigmaOS-appimaged management, SigmaOS-appimaged configuration, and SigmaOS-appimaged lifecycle
-- **Tracking**: Supports SigmaOS-appimaged status, SigmaOS-appimaged tracking, and SigmaOS-appimaged lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-appimaged configurations or unsupported SigmaOS-appimaged types
+- **Provides:** component
+- **Maturity:** Implemented
+- **Language:** rust
 
-## API
-The component provides the following public APIs:
--  - Manage a SigmaOS-appimaged by given configuration
--  - Register a SigmaOS-appimaged by given name
--  - Get SigmaOS-appimaged status and SigmaOS-appimaged availability
--  - Track SigmaOS-appimaged management and SigmaOS-appimaged tracking
-- Error types for SigmaOS-appimaged failure scenarios or unsupported SigmaOS-appimaged types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-appimaged configuration
-2. **Act**: Execute the code under test (SigmaOS-appimaged init, SigmaOS-appimaged management)
-3. **Assert**: Verify the expected SigmaOS-appimaged results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-Example:
+## Development & verification
 
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-appimaged-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
 
-## Development
-- Follows Rust best practices with 
-- SigmaOS-appimaged initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-appimaged failure scenarios
-- Unit tests provided for SigmaOS-appimaged management and configuration
-- Integration tests for full SigmaOS-appimaged system with actual SigmaOS-appimaged integration
+## See Also
 
-## TODO
-- Add support for additional SigmaOS-appimaged types
-- Expand SigmaOS-appimaged capabilities (SigmaOS-appimaged features, SigmaOS-appimaged configurations, SigmaOS-appimaged tracking)
-- Add lifecycle features (SigmaOS-appimaged tracking, SigmaOS-appimaged lifecycle, SigmaOS-appimaged propagation)
-- Create integration tests with actual SigmaOS-appimaged systems and SigmaOS-appimaged integration
-- Implement SigmaOS-appimaged persistence and SigmaOS-appimaged state management
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
