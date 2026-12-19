@@ -1,6 +1,6 @@
 ---
 name: sigmaos-appimaged-maintenance
-description: Maintain SigmaOS-appimaged (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-appimaged (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-appimaged Maintenance & Parity Skill
