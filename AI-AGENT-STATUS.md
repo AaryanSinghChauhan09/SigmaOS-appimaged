@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-appimaged
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Scaffold stub Consolidated into SigmaOS-appimage (stub removal 2026-12-08)
 - **Implementation:** Rust crate — 3 source file(s), ~908 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: fix AGENTS.md title component name (2026-12-20)
+- **Last commit:** docs: replace placeholder descriptions with real component descriptions (2026-12-20)
 - **Working tree:** clean
 
 ## Connection status
