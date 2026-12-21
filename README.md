@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-appimage`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-appimage. Repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
