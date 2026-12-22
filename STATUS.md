@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Scaffold stub Consolidated into SigmaOS-appimage (stub removal 2026-12-08).
+- **Description:** Scaffold stub Consolidated into SigmaOS-appimage (stub removal 2026-12-08)
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-appimaged` · Version `0.1.0` · Kind `image_graphics` · Category `Graphics`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
