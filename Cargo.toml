@@ -3,7 +3,7 @@ name = "sigmaos_appimaged"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS appimaged component"
+description = "Scaffold stub Consolidated into SigmaOS-appimage (stub removal 2026-12-08)"
 
 [dependencies]
 
